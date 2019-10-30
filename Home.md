@@ -1,0 +1,3 @@
+Welcome to the my_test wiki!
+
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
